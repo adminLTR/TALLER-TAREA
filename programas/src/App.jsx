@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Counter from "./components/Counter";
-import TodoList from "./components/TodoList";
+import TodoList from "./components/ToDoList";
 
 function App() {
   const [tab, setTab] = useState("counter");
